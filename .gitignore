@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# API keys and connection strings
+.env
+*.env
+.streamlit/secrets.toml
+
+# MLflow local store
+mlruns/
+mlflow.db
+
+# OS / editor
+.DS_Store
+.vscode/
+*.zip
+
+# Virtual environment
+.venv/
+
+# Airflow
+airflow/.env
+**/.env
+
+# Airflow runtime scratch (keep dags/ + README + compose)
+airflow/logs/
+airflow/plugins/
+airflow/config/
+
+.devcontainer/
